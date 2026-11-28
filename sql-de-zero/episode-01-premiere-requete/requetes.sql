@@ -6,7 +6,8 @@
 SELECT 1 + 1;
 
 -- La ligne de chargement (expliquée à la fin de la vidéo)
-CREATE TABLE prenoms AS SELECT * FROM read_csv('https://raw.githubusercontent.com/k4nsuke/pandadata/main/donnees/prenoms-1900-2025.csv');
+-- .csv.gz : le même fichier, compressé ; DuckDB le décompresse tout seul
+CREATE TABLE prenoms AS SELECT * FROM read_csv('https://raw.githubusercontent.com/k4nsuke/pandadata/main/donnees/prenoms-1900-2025.csv.gz');
 
 -- Quelles colonnes ?
 DESCRIBE prenoms;

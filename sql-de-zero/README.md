@@ -7,8 +7,10 @@ Les requêtes de la série « SQL de zéro » de la chaîne YouTube PandaData. T
 Ouvre https://shell.duckdb.org, colle cette ligne, Entrée :
 
 ```sql
-CREATE TABLE prenoms AS SELECT * FROM read_csv('https://raw.githubusercontent.com/k4nsuke/pandadata/main/donnees/prenoms-1900-2025.csv');
+CREATE TABLE prenoms AS SELECT * FROM read_csv('https://raw.githubusercontent.com/k4nsuke/pandadata/main/donnees/prenoms-1900-2025.csv.gz');
 ```
+
+Le `.gz` à la fin, c'est le même fichier, compressé : DuckDB le décompresse tout seul.
 
 Si tu fermes l'onglet, la table s'efface : recolle la ligne, et tout revient.
 

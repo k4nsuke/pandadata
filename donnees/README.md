@@ -10,5 +10,5 @@ Les fichiers que les vidéos chargent par leur adresse. Un fichier publié ici n
 Pour le charger dans https://shell.duckdb.org :
 
 ```sql
-CREATE TABLE prenoms AS SELECT * FROM read_csv('https://raw.githubusercontent.com/k4nsuke/pandadata/main/donnees/prenoms-1900-2025.csv');
+CREATE TABLE prenoms AS SELECT * FROM read_csv('https://raw.githubusercontent.com/k4nsuke/pandadata/main/donnees/prenoms-1900-2025.csv.gz');
 ```
