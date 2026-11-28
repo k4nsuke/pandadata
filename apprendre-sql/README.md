@@ -30,7 +30,7 @@ Un dossier par épisode, numéroté dans l'ordre des vidéos : un `README.md` (l
 
 | Épisode | Vidéo | Requêtes |
 |---|---|---|
-| 1 · Ta première requête (SELECT, FROM, ORDER BY, LIMIT) | sortie le jeudi 19/11/2026 | [episode-01-premiere-requete](episode-01-premiere-requete/) |
+| 1 · Ta première requête (SELECT, FROM, ORDER BY, LIMIT) | sortie le jeudi 3/12/2026 | [episode-01-premiere-requete](episode-01-premiere-requete/) |
 
 ## Licence
 
