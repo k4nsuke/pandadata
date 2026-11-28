@@ -1,6 +1,6 @@
-# SQL de zéro · PandaData
+# Apprendre SQL · PandaData
 
-Les requêtes de la série « SQL de zéro » de la chaîne YouTube PandaData. Tout se fait dans un onglet de navigateur, sur https://shell.duckdb.org : rien à installer, pas de compte.
+Les requêtes de la série « Apprendre SQL » de la chaîne YouTube PandaData. Tout se fait dans un onglet de navigateur, sur https://shell.duckdb.org : rien à installer, pas de compte.
 
 ## Charger le fichier
 

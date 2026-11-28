@@ -1,6 +1,6 @@
 # Épisode 1 · Ta première requête
 
-La vidéo : sortie le jeudi 19 novembre 2026.
+La vidéo : sortie le jeudi 3 décembre 2026.
 
 On y voit `SELECT`, `FROM`, `ORDER BY` et `LIMIT`, sur le fichier des prénoms de l'INSEE.
 

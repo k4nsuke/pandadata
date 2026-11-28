@@ -1,4 +1,4 @@
--- SQL de zéro · épisode 1 · Ta première requête
+-- Apprendre SQL · épisode 1 · Ta première requête
 -- Toutes les requêtes de la vidéo, dans l'ordre. À coller dans https://shell.duckdb.org
 -- Fichier : INSEE, Fichier des prénoms, édition 2026, Licence Ouverte
 
