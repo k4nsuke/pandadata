@@ -46,11 +46,13 @@ FROM prenoms
 ORDER BY periode DESC, valeur DESC
 LIMIT 5;
 
--- La requête écrite par l'IA (WHERE, c'est l'épisode 2)
-SELECT prenom, valeur
+-- La requête écrite par l'IA, telle qu'elle l'a rendue (WHERE, c'est l'épisode 2 ; GROUP BY, l'épisode 3)
+SELECT prenom, SUM(valeur) AS total
 FROM prenoms
-WHERE sexe = 2 AND periode = 2025
-ORDER BY valeur DESC
+WHERE sexe = 2
+  AND periode = 2025
+GROUP BY prenom
+ORDER BY total DESC
 LIMIT 5;
 
 -- À toi : trie par valeur dans le sens qui monte, cinq lignes.
